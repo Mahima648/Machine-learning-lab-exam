@@ -2,7 +2,7 @@
 # Machine Learning Laboratory Examination
 
 ## Student Details
-- Roll Number: 26201341
+- Roll Number: 26901341
 - Course: M.Tech Artificial Intelligence
 - Institution: NIT Jalandhar
 - Year: 2026
